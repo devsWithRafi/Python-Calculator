@@ -9,26 +9,26 @@ oparetors = {
 }
 
 # (Addition)============
-def calcu__lation1(a,b):
+def Addition(a,b):
     print(f"Your Result {round((a + b), 2)}")
 
 # (Subtraction)=========
-def calcu__lation2(a,b):
+def Subtraction(a,b):
     print(f"Your Result {round((a - b), 2)}")
 
 # (Division)============
-def calcu__lation3(a,b):
+def Division(a,b):
     if b == 0:
         print("Error: Cannot divide by zero!")
     else:
         print(f"Your Result {round((a / b), 2)}")
 
 # (Multiplication)======
-def calcu__lation4(a,b):
+def Multiplication(a,b):
     print(f"Your Result {round((a * b), 2)}")
 
 # (Power)===============
-def calcu__lation5(a,b):
+def to_Power(a,b):
     print(f"Your Result {round((a ** b), 2)}")
 
 
@@ -41,26 +41,27 @@ while True:
     
     if takeInput in ["+", "-", "/", "*", "^", "Exit", "1", "2", "3", "4", "5", "0"]:
 
-        if takeInput in ["Exit", "0"]:
+        if takeInput in ["Exit", "0"]: # For Exit
             print("Calculator closed. Goodbye!")
-            break
+            break # Exit
         print(f"Your  Action {takeInput}")
 
         calcu_1 = float(input("Enter 1st num "))
         calcu_2 = float(input("Enter 2nd num "))
 
         if takeInput in ["+", "1"]:
-            calcu__lation1(calcu_1, calcu_2)
+            Addition(calcu_1, calcu_2)
         elif takeInput in ["-", "2"]:
-            calcu__lation2(calcu_1, calcu_2)
+            Subtraction(calcu_1, calcu_2)
         elif takeInput in ["/", "3"]:
-            calcu__lation3(calcu_1, calcu_2)
+            Division(calcu_1, calcu_2)
         elif takeInput in ["*", "4"]:
-            calcu__lation4(calcu_1, calcu_2)
+            Multiplication(calcu_1, calcu_2)
         elif takeInput in ["^", "5"]:
-            calcu__lation5(calcu_1, calcu_2)
+            to_Power(calcu_1, calcu_2)
         else:
             print(f"❌ {takeInput} Not found!")
 
     else:
         print(f"❌ {takeInput} Not found!")
+
